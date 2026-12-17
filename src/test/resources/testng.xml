@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Thread counts are low on purpose: Restful Booker is a shared public server -->
+<suite name="API Suite" parallel="methods" thread-count="3" data-provider-thread-count="2">
+  <test name="Booking API">
+    <packages>
+      <package name="com.sdet.api.tests"/>
+    </packages>
+  </test>
+</suite>
